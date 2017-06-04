@@ -1,4 +1,4 @@
-### Basic Test
+### Simple Test
 
 ```
 public async Task Test()
@@ -67,7 +67,7 @@ public async Task Test()
 
 In the example above, when ANTS starts the Asp.Net application it creates an instance `MyAppDomainWorker` in the same App Domain the Asp.Net application runs in. You can use `AfterApplicationStarts` and `BeforeApplicationStarts` methods to help load you test configurations.
 
-### Callbacks to the Default App Domain
+### Test With Configurations and Callbacks to the Default App Domain
 
 Sometimes your domain worker for the Asp.Net application will need to communicate with the default App Domain were the test is running. ANTS supports this by creating a domain worker for the default App Domain. This domain worker is a singleton (created once for the process). Below is a modified example from the example above:
 
